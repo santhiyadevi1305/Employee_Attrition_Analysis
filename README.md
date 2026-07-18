@@ -1,5 +1,4 @@
 # Employee_Attrition_Analysis
-# Employee Attrition Analysis
 
 ## 📌 Project Description
 This project aims to predict employee attrition using machine learning techniques. It helps organizations identify employees who are likely to leave.
